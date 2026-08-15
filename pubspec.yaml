@@ -1,0 +1,19 @@
+name: kairos_workspace
+description: Workspace root for the Kairos monorepo.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.13.3
+
+workspace:
+  - apps/kairos
+  - packages/core
+  - packages/canvas
+  - packages/agenda_ui
+  - packages/widgets
+  - packages/platform_integrations
+  - packages/persistence
+  - packages/sync
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
