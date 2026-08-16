@@ -1,0 +1,37 @@
+name: kairos
+description: "Kairos: a personal daybook for daily planning and freeform notes."
+publish_to: 'none'
+version: 0.1.0+1
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  kairos_agenda_ui:
+    path: ../../packages/agenda_ui
+  kairos_canvas:
+    path: ../../packages/canvas
+  kairos_core:
+    path: ../../packages/core
+  kairos_persistence:
+    path: ../../packages/persistence
+  kairos_platform_integrations:
+    path: ../../packages/platform_integrations
+  kairos_sync:
+    path: ../../packages/sync
+  kairos_widgets:
+    path: ../../packages/widgets
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    # Onboarding illustrations.
+    - assets/onboarding/
