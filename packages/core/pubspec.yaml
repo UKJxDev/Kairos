@@ -1,0 +1,10 @@
+name: kairos_core
+description: "Pure Dart domain logic and data models for Kairos. No Flutter."
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dev_dependencies:
+  test: ^1.31.1
