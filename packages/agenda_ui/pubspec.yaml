@@ -1,0 +1,17 @@
+name: kairos_agenda_ui
+description: "Flutter UI for the Kairos Agenda: tasks, events, and reminders."
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  kairos_core:
+    path: ../core
+  kairos_widgets:
+    path: ../widgets
+  latlong2: ^0.10.1

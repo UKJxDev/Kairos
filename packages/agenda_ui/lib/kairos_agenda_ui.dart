@@ -1,0 +1,5 @@
+/// Flutter UI for the Kairos Agenda: tasks, events, and reminders.
+library;
+
+export 'src/agenda_item_tile.dart';
+export 'src/agenda_section.dart';
