@@ -1,0 +1,20 @@
+name: kairos_persistence
+description: "Local database layer for Kairos."
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  drift: ^2.35.1
+  drift_flutter: ^0.3.1
+  flutter:
+    sdk: flutter
+  kairos_core:
+    path: ../core
+dev_dependencies:
+  build_runner: ^2.16.1
+  drift_dev: ^2.35.1
+  flutter_test:
+    sdk: flutter
