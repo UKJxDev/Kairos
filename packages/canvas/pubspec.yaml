@@ -1,0 +1,19 @@
+name: kairos_canvas
+description: "Flutter rendering and gestures for the Kairos Daily Note canvas."
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  kairos_core:
+    path: ../core
+  kairos_widgets:
+    path: ../widgets
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
