@@ -7,3 +7,4 @@ export 'src/agenda_list_editor.dart';
 export 'src/agenda_list_page.dart';
 export 'src/agenda_page.dart';
 export 'src/agenda_section.dart';
+export 'src/location_picker.dart';

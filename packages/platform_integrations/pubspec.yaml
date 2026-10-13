@@ -1,0 +1,20 @@
+name: kairos_platform_integrations
+description: "Bridges to OS calendars, reminders, notifications, and home-screen widgets."
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^22.3.1
+  geocoding: ^5.0.0
+  geolocator: ^14.1.1
+  google_sign_in: ^7.2.0
+  image_picker: ^1.2.3
+  kairos_core:
+    path: ../core
+  path_provider: ^2.1.6
+  timezone: ^0.11.1
