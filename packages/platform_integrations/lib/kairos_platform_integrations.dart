@@ -3,3 +3,4 @@
 library;
 
 export 'src/places.dart';
+export 'src/photo_files.dart';
