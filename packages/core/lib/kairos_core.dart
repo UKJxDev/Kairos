@@ -12,3 +12,4 @@ export 'src/canvas/canvas_history.dart';
 export 'src/canvas/canvas_state.dart';
 export 'src/canvas/canvas_transform.dart';
 export 'src/canvas/daily_note_store.dart';
+export 'src/profile/profile.dart';
