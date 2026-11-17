@@ -1,0 +1,19 @@
+name: kairos_sync
+description: "Cross-device sync for Kairos, built on core's merge logic."
+publish_to: 'none'
+resolution: workspace
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  http: ^1.6.0
+  kairos_core:
+    path: ../core
+
+dev_dependencies:
+  drift: ^2.35.1
+  flutter_test:
+    sdk: flutter
+  kairos_persistence:
+    path: ../persistence
