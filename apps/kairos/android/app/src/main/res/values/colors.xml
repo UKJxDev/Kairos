@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Kairos brand colours, sampled from the provided logo and splash art. -->
+    <color name="ic_launcher_background">#FFFFFF</color>
+    <!-- The indigo behind the splash logo; Android 12+ splash background. -->
+    <color name="splash_background">#3938B9</color>
+</resources>
